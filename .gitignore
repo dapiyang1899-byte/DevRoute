@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/CHANGELOG.md
+!/LICENSE
+!/SECURITY.md
+!/DevRoute.cmd
+!/Import.cmd
+!/engine.cjs
+!/app.cjs
+!/local.cjs
+!/extract.py
+!/test.cjs
+!/.github/
+!/.github/workflows/
+!/.github/workflows/test.yml
